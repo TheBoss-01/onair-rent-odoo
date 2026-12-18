@@ -111,3 +111,7 @@ Ejemplo: Grandes Eventos Turia alquila 2 cámaras Sony ZV-E10 y 2 micrófonos Sh
 ├── Productos/           # imágenes del catálogo
 └── Usuarios/            # fotos de los usuarios
 ```
+
+## Autoría
+
+Proyecto de grupo de Sistemas de Gestión Empresarial, 2º DAM.
